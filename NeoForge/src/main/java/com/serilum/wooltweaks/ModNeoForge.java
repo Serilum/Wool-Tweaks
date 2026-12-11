@@ -1,7 +1,7 @@
 package com.serilum.wooltweaks;
 
-import com.natamus.collective.check.RegisterMod;
-import com.natamus.collective.check.ShouldLoadCheck;
+import com.serilum.collective.check.RegisterMod;
+import com.serilum.collective.check.ShouldLoadCheck;
 import com.serilum.wooltweaks.neoforge.events.NeoForgeWoolClickEvent;
 import com.serilum.wooltweaks.util.Reference;
 import net.neoforged.neoforge.common.NeoForge;
