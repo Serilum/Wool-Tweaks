@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "wooltweaks",
-  "version": "4.1",
+  "version": "4.2",
 
   "name": "Wool Tweaks",
   "description": "Dye beds, wool blocks and beds with a right-click in the world. Adds wool to string recipe for all wool blocks and allows players to dye any colour wool block with any dye.",
@@ -23,7 +23,7 @@
     "fabric-api": "*",
     "minecraft": ">=26.4",
     "java": ">=25",
-    "collective": ">=9.2"
+    "collective": ">=9.6"
   },
 
   "custom": {
